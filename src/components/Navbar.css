@@ -1,0 +1,47 @@
+.navbar {
+  width: 100%;
+  background: transparent;
+  padding: 10px 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+/* brand + hamburger */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hamburger {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+/* nav links row */
+.nav-links {
+  display: flex;
+  gap: 8px;
+  margin-left: 6px;
+}
+
+.nav-links a {
+  background: white;
+  border: 1px solid #cfcfcf;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #111827;
+  font-size: 14px;
+}

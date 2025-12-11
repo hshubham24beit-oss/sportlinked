@@ -1,0 +1,34 @@
+/* Page background */
+.home-wrapper {
+  background: #f6f7f9;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Center column */
+.feed-container {
+  max-width: 760px;       /* this gives the exact screenshot width */
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+/* Titles */
+.feed-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.feed-subtitle {
+  text-align: center;
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+/* Cards spacing */
+.feed-container > * {
+  margin-bottom: 28px;
+}
